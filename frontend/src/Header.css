@@ -1,0 +1,269 @@
+
+/* ==============================
+   PTO HEADER
+================================ */
+
+.pto-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5da;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.header-container {
+  width: min(1250px, calc(100% - 64px));
+  min-height: 82px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* ==============================
+   LOGO
+================================ */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  min-width: 190px;
+}
+
+.brand-logo img {
+  display: block;
+  width: 190px;
+  height: 72px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* ==============================
+   NAVIGATION
+================================ */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: auto;
+}
+
+.nav-links a {
+  color: #173d35;
+  font-size: 13px;
+  font-weight: 700;
+  transition: color 0.25s ease;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #72916c;
+}
+
+/* ==============================
+   HEADER ACTIONS
+================================ */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Search */
+
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 185px;
+  padding: 10px 13px;
+  border: 1px solid #e5e5da;
+  background: #f5f2e9;
+  color: #173d35;
+}
+
+.header-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #173d35;
+  font-size: 12px;
+}
+
+.header-search input::placeholder {
+  color: #87918a;
+}
+
+/* Subscribe Button */
+
+.header-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 15px;
+  background: #173d35;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.header-cta:hover {
+  background: #72916c;
+  color: #ffffff;
+}
+
+/* ==============================
+   MOBILE MENU BUTTON
+================================ */
+
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #e5e5da;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #173d35;
+  cursor: pointer;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 1050px) {
+  .header-container {
+    width: calc(100% - 40px);
+    gap: 20px;
+  }
+
+  .brand-logo {
+    min-width: 150px;
+  }
+
+  .brand-logo img {
+    width: 150px;
+  }
+
+  .nav-links {
+    gap: 17px;
+  }
+
+  .header-search {
+    width: 155px;
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .header-container {
+    min-height: 72px;
+    gap: 12px;
+  }
+
+  .brand-logo {
+    min-width: 0;
+  }
+
+  .brand-logo img {
+    width: 150px;
+    height: 58px;
+  }
+
+  .header-actions {
+    margin-left: auto;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .header-search {
+    width: 170px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin-left: 0;
+    padding: 10px 22px 18px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5da;
+    box-shadow: 0 12px 20px rgba(23, 61, 53, 0.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 14px 5px;
+    border-bottom: 1px solid #e5e5da;
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+  .header-container {
+    width: calc(100% - 24px);
+    gap: 8px;
+  }
+
+  .brand-logo img {
+    width: 120px;
+    height: 50px;
+  }
+
+  .header-search {
+    width: 130px;
+    padding: 9px;
+    gap: 6px;
+  }
+
+  .header-search svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .header-search input {
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    width: 36px;
+    height: 36px;
+  }
+}
